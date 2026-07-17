@@ -14,6 +14,8 @@ const Header = ({ tagline }) => (
     <h3 className="tagline">
       <span>{tagline}</span>
     </h3>
+    <h2>12</h2>
+    <h1>ppppppppppppppp</h1>
   </header>
 );
 
