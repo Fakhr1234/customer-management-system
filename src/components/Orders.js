@@ -63,6 +63,8 @@ function Orders({ orders, fishes ,removefishs}) {
         })}
       </TransitionGroup>
       <h2>Total: {helpers.formatPrice(total)}</h2>
+      <h3>sssssssssssssssssss</h3>
+
     </div>
   );
 }
